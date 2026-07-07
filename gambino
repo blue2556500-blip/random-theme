@@ -1,0 +1,76 @@
+{
+  "name": "Gambino Family",
+  "description": "Cyber-grunge black & white theme with a distressed, skeletal edge.",
+  "authors": [
+    {
+      "name": "you",
+      "id": "0"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": ["#000000"],
+    "BACKGROUND_SECONDARY": ["#0a0a0a"],
+    "BACKGROUND_SECONDARY_ALT": ["#050505"],
+    "BACKGROUND_TERTIARY": ["#000000"],
+    "BACKGROUND_ACCENT": ["#1a1a1a"],
+    "BACKGROUND_FLOATING": ["#0d0d0d"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#000000"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#0a0a0a"],
+    "BACKGROUND_MESSAGE_HOVER": ["rgba(255,255,255,0.03)"],
+    "BACKGROUND_MODIFIER_HOVER": ["rgba(255,255,255,0.05)"],
+    "BACKGROUND_MODIFIER_ACTIVE": ["rgba(255,255,255,0.08)"],
+    "BACKGROUND_MODIFIER_SELECTED": ["rgba(255,255,255,0.1)"],
+    "BACKGROUND_MODIFIER_ACCENT": ["rgba(255,255,255,0.12)"],
+
+    "TEXT_NORMAL": ["#e8e8e8"],
+    "TEXT_MUTED": ["#8a8a8a"],
+    "TEXT_LINK": ["#c0c0c0"],
+    "HEADER_PRIMARY": ["#ffffff"],
+    "HEADER_SECONDARY": ["#9a9a9a"],
+    "INTERACTIVE_NORMAL": ["#c8c8c8"],
+    "INTERACTIVE_HOVER": ["#ffffff"],
+    "INTERACTIVE_ACTIVE": ["#ffffff"],
+    "INTERACTIVE_MUTED": ["#5a5a5a"],
+
+    "TEXT_DANGER": ["#e0e0e0"],
+    "TEXT_WARNING": ["#d4d4d4"],
+    "TEXT_POSITIVE": ["#ffffff"],
+    "STATUS_DANGER": ["#ffffff"],
+    "STATUS_WARNING": ["#c9c9c9"],
+    "STATUS_POSITIVE": ["#e6e6e6"],
+
+    "BRAND_EXPERIMENT": ["#ffffff"],
+    "CHANNELS_DEFAULT": ["#9d9d9d"],
+    "CHAT_BACKGROUND": ["#000000"],
+    "SCROLLBAR_THIN_THUMB": ["#2a2a2a"],
+    "SCROLLBAR_AUTO_THUMB": ["#2a2a2a"],
+    "SCROLLBAR_AUTO_TRACK": ["#000000"],
+    "BORDER_STRONG": ["#2a2a2a"],
+    "BORDER_FAINT": ["#151515"]
+  },
+  "rawColors": {
+    "PRIMARY_100": ["#ffffff"],
+    "PRIMARY_300": ["#c8c8c8"],
+    "PRIMARY_500": ["#8a8a8a"],
+    "PRIMARY_600": ["#5a5a5a"],
+    "PRIMARY_700": ["#2a2a2a"],
+    "PRIMARY_800": ["#141414"],
+    "PRIMARY_900": ["#000000"],
+    "BLACK_500": ["#0a0a0a"],
+    "BLACK_600": ["#000000"],
+    "BRAND_360": ["#c0c0c0"],
+    "WHITE_500": ["#ffffff"]
+  },
+  "background": {
+    "url": "",
+    "alpha": 0.15
+  },
+  "plus": {
+    "iconColors": {
+      "mic": "#e8e8e8",
+      "video": "#e8e8e8",
+      "soundboard": "#e8e8e8"
+    }
+  }
+}
